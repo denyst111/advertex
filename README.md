@@ -1,27 +1,21 @@
-# ADVERTEX — Facebook Ads & Media Buying Platform
+# ADVERTEX — платформа про Facebook Ads та медіабаїнг
 
-A responsive, multi-page educational website about Facebook / Meta Ads media buying.
+Багатосторінковий адаптивний навчальний сайт українською мовою з англомовними професійними термінами там, де це доречно.
 
-## Pages
-- `index.html` — overview / homepage
-- `media-buying.html` — six-stage media buying workflow
-- `analytics.html` — interactive sample dashboard
-- `creatives.html` — creative concept gallery with filters
-- `tools.html` — working profit, ROI, ROAS, CPM, CPC, CTR and CPA calculators
-- `knowledge.html` — searchable glossary with category filters
+## Сторінки
+- `index.html` — головна сторінка
+- `media-buying.html` — етапи роботи медіабаєра
+- `analytics.html` — інтерактивний демонстраційний дашборд
+- `creatives.html` — бібліотека концепцій креативів із фільтрами
+- `tools.html` — калькулятори прибутку, ROI, ROAS, CPM, CPC, CTR та CPA
+- `knowledge.html` — пошуковий словник термінів
 
-## Run locally
-Open `index.html` in a browser. No build tools or dependencies are required.
+## Публікація через GitHub Pages
+1. Завантаж усі файли та папку `assets` у корінь репозиторію.
+2. Відкрий **Settings → Pages**.
+3. У **Build and deployment** обери **Deploy from a branch**.
+4. Вкажи гілку `main` і папку `/ (root)`, натисни Save.
 
-## Publish with GitHub Pages
-1. Create a new repository on GitHub (for example `advertex`).
-2. Upload all files and folders from this project. Keep the `assets` folder in the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the site. Your URL will look like `https://YOUR-USERNAME.github.io/advertex/`.
-
-## Notes
-- All dashboard values are illustrative demo data, not live Meta Ads data.
-- The website is an independent educational project and is not affiliated with or endorsed by Meta.
-- Google Fonts are loaded from Google Fonts; the rest of the site is static and works without a backend.
+## Примітки
+- Дані в дашборді демонстраційні, вони не підключені до реального рекламного акаунта.
+- Сайт є незалежним навчальним проєктом і не пов’язаний із Meta.
